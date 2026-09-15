@@ -18,3 +18,5 @@ This project was developed with the following technologies:
 - Git and Github
 - Figma
 
+
+
